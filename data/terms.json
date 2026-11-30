@@ -525,5 +525,38 @@
     "confidence": "high",
     "status": "published",
     "collected_at": "2026-11-23T06:49:56.920Z"
+  },
+  {
+    "id": "GOV-15",
+    "category": "GOV",
+    "term": "AI Slop",
+    "definition": "生成AIによって大量かつ低品質に量産されたデジタルコンテンツを指す俗語。Merriam-Websterの2025年の「今年の言葉」に選ばれ、実質的な価値や独自性を欠いたまま拡散するAI生成物の問題を示す概念として定着した。",
+    "source_url": "https://en.wikipedia.org/wiki/AI_slop",
+    "source_note": "Wikipedia",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-11-30T07:22:52.367Z"
+  },
+  {
+    "id": "AGT-13",
+    "category": "AGT",
+    "term": "Agent Mesh",
+    "definition": "複数のAIエージェントが共通のプロトコル（MCP・A2Aなど）を介して互いを発見・認証し、コンテキストやツールを共有しながら協調動作するための分散インフラ層。McKinseyが2025年6月のレポートで「agentic AI mesh」として体系化し、エンタープライズ向けマルチエージェント基盤として注目を集める。",
+    "source_url": "https://www.getmaxim.ai/articles/agentic-mesh-vs-agent-gateway/",
+    "source_note": "Maxim AI Blog",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-11-30T07:22:52.367Z"
+  },
+  {
+    "id": "AGT-14",
+    "category": "AGT",
+    "term": "Continuous AI",
+    "definition": "GitHubのGitHub Nextが提唱した概念で、CIパイプライン上で固定スクリプトの代わりにAIエージェントが自然言語ルールとアジェンティックな推論を用いてリポジトリ内のタスクを継続的に実行するパターン。コードレビューや翻訳同期など「ルールでは表現できないタスク」を自律的に処理する。",
+    "source_url": "https://github.blog/ai-and-ml/generative-ai/continuous-ai-in-practice-what-developers-can-automate-today-with-agentic-ci/",
+    "source_note": "GitHub Blog",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-11-30T07:22:52.367Z"
   }
 ]
