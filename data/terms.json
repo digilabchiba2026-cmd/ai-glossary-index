@@ -558,5 +558,38 @@
     "confidence": "high",
     "status": "published",
     "collected_at": "2026-11-30T07:22:52.367Z"
+  },
+  {
+    "id": "AGT-15",
+    "category": "AGT",
+    "term": "Agentic Commerce",
+    "definition": "AIエージェントがユーザーに代わって商品の検索・比較・購入までを自律的に実行するEコマースの新モデル。OpenAIとStripeが2025年9月にAgentic Commerce Protocol（ACP）を発表し注目を集めた。",
+    "source_url": "https://brandlight.ai/blog/agentic-commerce",
+    "source_note": "BrandLight",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-07T07:19:17.222Z"
+  },
+  {
+    "id": "GOV-16",
+    "category": "GOV",
+    "term": "Agent Sprawl",
+    "definition": "組織内でAIエージェントが一元的なインベントリ・所有権・ガバナンスなしに無制御に増殖する状態。2025年にローコードツールの普及でエンタープライズAI統治の重大課題として浮上し、Gartnerも警告を発した。",
+    "source_url": "https://sdtimes.com/ai-agent-governance/",
+    "source_note": "SD Times",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-07T07:19:17.222Z"
+  },
+  {
+    "id": "GOV-17",
+    "category": "GOV",
+    "term": "Generative Monoculture",
+    "definition": "LLMが生成するテキストの多様性が学習データに比べて著しく狭まる現象。アライメントチューニングが主因とされ、ICLR 2025で正式に定義・命名された。",
+    "source_url": "https://arxiv.org/abs/2407.02209",
+    "source_note": "arXiv / ICLR 2025",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-07T07:19:17.222Z"
   }
 ]
