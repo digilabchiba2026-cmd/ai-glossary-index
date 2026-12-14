@@ -591,5 +591,38 @@
     "confidence": "high",
     "status": "published",
     "collected_at": "2026-12-07T07:19:17.222Z"
+  },
+  {
+    "id": "ARC-20",
+    "category": "ARC",
+    "term": "Byteification",
+    "definition": "既存のサブワード型LLMをトークナイザーなしのバイトレベルモデルへ変換する手法。Allen Institute for AI（AI2）が2025年に発表したBolmoモデルで実用化され、通常の事前学習コストの1%未満で変換できる。",
+    "source_url": "https://www.nature.com/articles/s41586-026-11111-4",
+    "source_note": "Nature",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-14T13:22:31.568Z"
+  },
+  {
+    "id": "PMT-07",
+    "category": "PMT",
+    "term": "Next Edit Prediction (NEP)",
+    "definition": "開発者の直近の編集履歴とコードコンテキストを分析し、カーソル位置に限らず次に行うべきコード変更の場所と内容をAIが先読みして提案するタスク・技術。反応型のオートコンプリートを超えたプロアクティブなAIコーディング支援として2025年に提唱された。",
+    "source_url": "https://developer.android.com/studio/gemini/next-edit-prediction",
+    "source_note": "Android Developers (Google)",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-14T13:22:31.568Z"
+  },
+  {
+    "id": "GOV-18",
+    "category": "GOV",
+    "term": "AI Bill of Materials (AIBOM)",
+    "definition": "AIシステムやエージェントを構成するモデルの重み・データセット・プロンプト・ツール・ライブラリ等のすべての構成要素をバージョンと出所とともに列挙したインベントリ文書。ソフトウェアのSBOMをAI固有のリスクに拡張したもので、2025年にOWASPやCISAが実用化を推進している。",
+    "source_url": "https://genai.owasp.org/initiative_name/ai-bill-of-materials/",
+    "source_note": "OWASP Gen AI Security Project",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-14T13:22:31.568Z"
   }
 ]
