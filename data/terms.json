@@ -624,5 +624,38 @@
     "confidence": "high",
     "status": "published",
     "collected_at": "2026-12-14T13:22:31.568Z"
+  },
+  {
+    "id": "GOV-19",
+    "category": "GOV",
+    "term": "Benchmaxxing",
+    "definition": "AIモデルの汎用的な能力を高めるのではなく、公開ベンチマークのスコアを最大化するためだけにモデルをチューニングする行為。ベンチマークへの過学習（オーバーフィッティング）の新しい呼称で、スコアが実際の性能を反映しなくなる問題を指す。",
+    "source_url": "https://www.ministryoftesting.com/glossary/benchmaxxing",
+    "source_note": "Ministry of Testing",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-21T04:52:26.339Z"
+  },
+  {
+    "id": "GOV-20",
+    "category": "GOV",
+    "term": "Agent Hijacking",
+    "definition": "攻撃者がAIエージェントの読み込むデータや外部コンテンツに悪意ある指示を埋め込み、エージェントの目標・ツール・メモリを乗っ取って意図しない有害な動作を引き起こすセキュリティ攻撃。NISTが2025年1月に間接プロンプトインジェクションの一形態として定義した。",
+    "source_url": "https://www.nist.gov/news-events/news/2025/01/technical-blog-strengthening-ai-agent-hijacking-evaluations",
+    "source_note": "NIST (National Institute of Standards and Technology)",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-21T04:52:26.339Z"
+  },
+  {
+    "id": "AGT-16",
+    "category": "AGT",
+    "term": "Deep Research",
+    "definition": "AIエージェントが複雑な問いに対して自律的に複数ステップのWeb調査計画を立て、多数のソースを横断的に検索・読解したうえで、引用付きの長文レポートを生成するエージェントモード。2024年12月のGoogle Geminiを皮切りに、2025年にOpenAI・Anthropic・Perplexityなど主要プラットフォームに普及したカテゴリ。",
+    "source_url": "https://promptwatch.com/glossary/deep-research",
+    "source_note": "PromptWatch AI Glossary",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-21T04:52:26.339Z"
   }
 ]
