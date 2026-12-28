@@ -657,5 +657,38 @@
     "confidence": "high",
     "status": "published",
     "collected_at": "2026-12-21T04:52:26.339Z"
+  },
+  {
+    "id": "ARC-21",
+    "category": "ARC",
+    "term": "Reasoning Economy",
+    "definition": "LLMの推論精度（パフォーマンス）と推論コスト（トークン消費・計算量）のトレードオフを最適化する概念。2025年3月のarXivサーベイ論文「Harnessing the Reasoning Economy」で体系化され、必要最小限の推論ステップで最大の精度を得る効率的推論研究の中心概念となった。",
+    "source_url": "https://arxiv.org/abs/2503.24377",
+    "source_note": "arXiv (Harnessing the Reasoning Economy)",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-28T05:37:40.951Z"
+  },
+  {
+    "id": "AGT-17",
+    "category": "AGT",
+    "term": "Subagent",
+    "definition": "オーケストレーター（親エージェント）が特定のサブタスクを委譲するために起動する子AIエージェントで、独立したコンテキストウィンドウ・ツールセット・推論ループを持ち、完了後に要約結果のみを親に返す。2025年後半にClaude CodeなどでExplore・Planサブエージェントとして実装・普及し、マルチエージェントシステムの標準トポロジとなった。",
+    "source_url": "https://ppc.land/subagent/",
+    "source_note": "ppc.land AI Glossary",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-28T05:37:40.951Z"
+  },
+  {
+    "id": "AGT-18",
+    "category": "AGT",
+    "term": "Agentic Finance",
+    "definition": "AIエージェントが財務データを観察・推論し、ユーザーが定めた承認範囲内で支払い・照合・例外処理などの多段階ファイナンス業務を自律実行する運用モデル。2025年にGartner・金融機関・フィンテック各社が用語を定着させ、固定ルール自動化やチャットボットとは区別される第三世代の金融AIとして位置づけられている。",
+    "source_url": "https://arxiv.org/html/2603.13942",
+    "source_note": "arXiv (AI Agents in Financial Markets)",
+    "confidence": "high",
+    "status": "draft",
+    "collected_at": "2026-12-28T05:37:40.951Z"
   }
 ]
